@@ -1,0 +1,2 @@
+# pearlsol
+odoo apps publishing
